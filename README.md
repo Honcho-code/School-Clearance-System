@@ -1,6 +1,6 @@
 OUI Clearance System
 
-React, Node.js/Express, PostgreSQL, Socket.io | Live: school-clearance-system.vercel.app
+React, Node.js/Express, PostgreSQL, Socket.io | Live-Link: https://school-clearance-system.vercel.app/
 
 
 Problem: a university clearance process depended on manual, multi-office approvals.
